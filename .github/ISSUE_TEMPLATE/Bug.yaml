@@ -1,0 +1,49 @@
+name: 🐞 Bug Report
+description: Melde einen Fehler oder ein unerwartetes Verhalten in der Anwendung.
+title: "[Bug]: "
+labels:
+  - Bug
+
+body:
+  - type: textarea
+    id: beschreibung
+    attributes:
+      label: Beschreibung
+      description: Beschreibe den Fehler so genau wie möglich.
+      placeholder: Was ist passiert? Was hättest du erwartet?
+    validations:
+      required: true
+
+  - type: textarea
+    id: schritte
+    attributes:
+      label: Schritte zum Reproduzieren
+      description: Wie kann man den Fehler reproduzieren?
+      placeholder: |
+        1. Gehe zu '...'
+        2. Klicke auf '...'
+        3. Beobachte das Verhalten
+    validations:
+      required: true
+
+  - type: textarea
+    id: erwartetes_verhalten
+    attributes:
+      label: Erwartetes Verhalten
+      description: Beschreibe, was eigentlich passieren sollte.
+      placeholder: Z. B. „Das System sollte ... anzeigen.“
+    validations:
+      required: true
+
+  - type: textarea
+    id: umgebung
+    attributes:
+      label: Umgebung / System
+      description: Gib Details zur Laufzeitumgebung an.
+      placeholder: |
+        - OS: Windows 11 / macOS / Linux
+        - Unity Version: 6.x
+        - Browser (falls relevant): Chrome / Firefox / ...
+        - Gerät: Desktop / Mobile
+    validations:
+      required: true

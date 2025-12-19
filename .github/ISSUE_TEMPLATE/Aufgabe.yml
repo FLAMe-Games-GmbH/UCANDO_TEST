@@ -1,0 +1,26 @@
+name: 🧩 Aufgabe
+description: Erstelle eine neue Aufgabe mit Beschreibung und Akzeptanzkriterien.
+title: "[Aufgabe]: "
+labels:
+  - unassigned
+
+body:
+  - type: textarea
+    id: beschreibung
+    attributes:
+      label: Beschreibung
+      description: Beschreibe die Aufgabe detailliert.
+      placeholder: Welche Arbeit soll erledigt werden?
+    validations:
+      required: true
+
+  - type: textarea
+    id: akzeptanzkriterien
+    attributes:
+      label: Akzeptanzkriterien
+      description: Definiere, wann die Aufgabe als abgeschlossen gilt.
+      placeholder: |
+        - Funktion X ist implementiert
+        - Tests sind grün
+    validations:
+      required: true
